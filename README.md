@@ -1,5 +1,9 @@
 # Đếm ngược ngày nghỉ lễ
 
+[![Thiệp hôm nay: ngày dương, ngày âm và kỳ nghỉ tiếp theo](https://hieucuopbien123.github.io/holiday-countdown/og.png)](https://hieucuopbien123.github.io/holiday-countdown/)
+
+Thiệp trên được vẽ lại mỗi ngày (theo giờ Việt Nam). Bấm vào để mở trang.
+
 Trang web tĩnh: không cần cài đặt, không cần build, không gọi API. Mở `index.html` là chạy.
 
 ## Đưa lên GitHub Pages
