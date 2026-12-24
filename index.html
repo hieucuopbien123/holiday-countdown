@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đếm ngược ngày nghỉ lễ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="settings">
+      <label><span data-i18n="country"></span> <select id="country"></select></label>
+      <label><span data-i18n="language"></span> <select id="language"></select></label>
+    </div>
+
+    <h1 data-i18n="title"></h1>
+
+    <section class="today">
+      <div>
+        <p id="today-weekday"></p>
+        <b id="today-day"></b>
+        <p id="today-month"></p>
+      </div>
+      <div>
+        <p data-i18n="lunarHeading"></p>
+        <b id="lunar-day"></b>
+        <p id="lunar-month"></p>
+        <p id="lunar-canchi" class="detail"></p>
+      </div>
+      <small data-i18n="vietnamTime"></small>
+    </section>
+
+    <section class="hero">
+      <p id="next-label"></p>
+      <h2 id="next-name"></h2>
+      <p id="next-date"></p>
+      <p id="next-days"></p>
+      <div id="clock"></div>
+    </section>
+
+    <button type="button" id="share" class="share" data-i18n="makeCard"></button>
+
+    <dialog id="card-dialog">
+      <img id="card-image" alt="">
+      <div>
+        <button type="button" id="card-share" class="active" data-i18n="share"></button>
+        <button type="button" id="card-download" data-i18n="download"></button>
+        <button type="button" id="card-close" data-i18n="close"></button>
+      </div>
+    </dialog>
+
+    <section class="stats">
+      <div><b id="stat-holidays"></b><span id="stat-holidays-label"></span></div>
+      <div><b id="stat-year"></b><span id="stat-year-label"></span></div>
+    </section>
+
+    <div class="toolbar">
+      <div id="years"></div>
+    </div>
+
+    <h3 data-i18n="officialHeading"></h3>
+    <ul id="official"></ul>
+
+    <section id="others-section">
+      <h3 data-i18n="othersHeading"></h3>
+      <ul id="others"></ul>
+    </section>
+
+    <footer><span id="note"></span> <a id="source" target="_blank" rel="noopener" data-i18n="source"></a></footer>
+  </main>
+
+  <script src="lunar.js"></script>
+  <script src="holidays.js"></script>
+  <script src="countries.js"></script>
+  <script src="i18n.js"></script>
+  <script src="card.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
