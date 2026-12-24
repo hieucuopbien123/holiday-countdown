@@ -75,5 +75,42 @@ const Card = (() => {
     return canvas;
   }
 
-  return { draw };
+  // Ảnh ngang 1200x630 hiện khi dán link lên mạng xã hội
+  function drawPreview(data) {
+    const canvas = document.createElement('canvas');
+    canvas.width = 1200;
+    canvas.height = 630;
+    const ctx = canvas.getContext('2d');
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+
+    const gradient = ctx.createLinearGradient(0, 0, 1200, 630);
+    gradient.addColorStop(0, '#d62828');
+    gradient.addColorStop(1, '#f77f00');
+    ctx.fillStyle = gradient;
+    ctx.fillRect(0, 0, 1200, 630);
+    box(ctx, 40, 40, 1120, 550, 36, '#fffaf2');
+    box(ctx, 70, 70, 340, 490, 28, '#fdeed6');
+
+    const left = { x: 240, width: 300 };
+    line(ctx, data.weekday, 125, 40, { ...left, weight: 600 });
+    line(ctx, data.day, 255, 180, { ...left, weight: 800, color: '#d62828' });
+    line(ctx, data.monthYear, 375, 30, left);
+    line(ctx, `${data.zodiac} ${data.lunarDate}`, 460, 32, { ...left, weight: 700 });
+    line(ctx, data.canChi, 510, 24, { ...left, color: '#7a5c3a' });
+
+    const right = { x: 785, width: 690 };
+    line(ctx, data.nextLabel, 135, 34, { ...right, color: '#666' });
+    line(ctx, data.nextName, 225, 70, { ...right, weight: 800 });
+    line(ctx, data.nextDate, 310, 30, { ...right, color: '#666' });
+    if (data.countdown) {
+      box(ctx, 485, 375, 600, 110, 55, '#d62828');
+      line(ctx, data.countdown, 432, 50, { x: 785, width: 540, weight: 800, color: '#fff' });
+    }
+    line(ctx, data.footer, 535, 26, { ...right, color: '#8a8a8a' });
+
+    return canvas;
+  }
+
+  return { draw, drawPreview };
 })();

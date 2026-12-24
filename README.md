@@ -48,6 +48,14 @@ https://<tên-tài-khoản>.github.io/holiday-countdown/
 
 Trang tự cập nhật sau khoảng một phút. Nếu vẫn thấy bản cũ, nhấn `Ctrl + F5`.
 
+## Ảnh xem trước khi dán link
+
+Workflow vẽ lại `og.png` (lịch Việt Nam, tiếng Việt) mỗi khi đẩy code và mỗi ngày lúc 0 giờ Việt Nam. GitHub có thể chạy trễ.
+
+- Mạng xã hội lưu lại ảnh cũ. Bài đã đăng thường không đổi ảnh. Khi đăng bài mới, thêm ngày vào cuối link, ví dụ `?d=20261224`, hoặc làm mới bằng [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/).
+- GitHub tự tắt lịch chạy nếu repository không có hoạt động trong 60 ngày. Khi đó vào tab **Actions** và bật lại.
+- Nếu đổi tên tài khoản hoặc repository, sửa địa chỉ `og:image` trong `index.html`.
+
 ## Lỗi thường gặp
 
 | Hiện tượng | Cách xử lý |
