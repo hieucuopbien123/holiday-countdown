@@ -1,5 +1,7 @@
 # Đếm ngược ngày nghỉ lễ
 
+**Xem trang:** <https://hieucuopbien123.github.io/holiday-countdown/>
+
 [![Thiệp hôm nay: ngày dương, ngày âm và kỳ nghỉ tiếp theo](https://hieucuopbien123.github.io/holiday-countdown/og.png)](https://hieucuopbien123.github.io/holiday-countdown/)
 
 Thiệp trên được vẽ lại mỗi ngày (theo giờ Việt Nam). Bấm vào để mở trang.
